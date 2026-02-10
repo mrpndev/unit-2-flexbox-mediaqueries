@@ -1,0 +1,65 @@
+/* 
+	? Flexbox
+	* module which divides our wireframe
+	* breaks it down into parent & child containers
+	* uses properties and values that are custom to it
+	* follows a pattern which controls its children
+*/
+
+* {
+	padding: 0;
+	margin: 0;
+	border: 0;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Helper Ruleset */
+.flex-column {
+	display: flex;
+	flex-direction: column;
+}
+
+.flex-container {
+	border: 2px solid black;
+
+	display: flex;
+	/* Enables flex container powers */
+
+	flex-direction: row;
+	/* defines main axis and aligns against it */
+
+	justify-content: space-evenly;
+	/* aligns along the main axis */
+
+	align-items: stretch;
+
+	height: 250px;
+
+	/* 
+		!WARNING -- is your justify-content or align-items not working?
+		check where your main or cross axis is. Do you have enough space??
+	*/
+}
+
+.pic {
+	width: 200px;
+}
+
+.flex-row-show {
+	display: flex;
+
+	flex-wrap: wrap;
+	/* enables break into next line when resizing */
+}
+
+.flex-children {
+	background-color: salmon;
+}
+
+#about-me {
+	background-color: rebeccapurple;
+	color: white;
+	display: flex;
+	justify-content: center;
+	width: 150px;
+}
